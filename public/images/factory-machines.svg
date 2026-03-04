@@ -1,0 +1,25 @@
+<svg width="900" height="560" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="560" fill="#F8F6F1"/>
+  <rect x="70" y="100" width="760" height="360" rx="24" fill="#E9EDF5"/>
+  <g fill="#17375F">
+    <rect x="110" y="160" width="120" height="66" rx="10"/>
+    <rect x="260" y="160" width="120" height="66" rx="10"/>
+    <rect x="410" y="160" width="120" height="66" rx="10"/>
+    <rect x="560" y="160" width="120" height="66" rx="10"/>
+    <rect x="710" y="160" width="80" height="66" rx="10"/>
+  </g>
+  <g fill="#B49353">
+    <rect x="110" y="252" width="120" height="66" rx="10"/>
+    <rect x="260" y="252" width="120" height="66" rx="10"/>
+    <rect x="410" y="252" width="120" height="66" rx="10"/>
+    <rect x="560" y="252" width="120" height="66" rx="10"/>
+    <rect x="710" y="252" width="80" height="66" rx="10"/>
+  </g>
+  <g fill="#445F86">
+    <rect x="110" y="344" width="120" height="66" rx="10"/>
+    <rect x="260" y="344" width="120" height="66" rx="10"/>
+    <rect x="410" y="344" width="120" height="66" rx="10"/>
+    <rect x="560" y="344" width="120" height="66" rx="10"/>
+    <rect x="710" y="344" width="80" height="66" rx="10"/>
+  </g>
+</svg>
