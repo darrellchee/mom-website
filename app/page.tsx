@@ -511,21 +511,24 @@ export default function Home() {
         <section className="mx-auto max-w-7xl px-4 py-16 md:px-6">
           <SectionTitle eyebrow={t.clients.eyebrow} title={t.clients.title} />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {t.clients.items.map((client) => (
-              <article key={client.name} className="rounded-2xl border border-[#e7e4d8] bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
-                <div className="overflow-hidden rounded-xl border border-[#ece8db] bg-[#fcfcfa]">
-                  <Image
-                    src={client.logo}
-                    alt={`${client.name} logo`}
-                    width={520}
-                    height={220}
-                    className="h-24 w-full object-contain p-2"
-                  />
-                </div>
-                <p className="mt-3 text-sm font-semibold text-[#1b3459]">{client.name}</p>
-                {"note" in client ? <p className="mt-1 text-xs text-[#6a707b]">{client.note}</p> : null}
-              </article>
-            ))}
+            {t.clients.items.map((client) => {
+              const note = "note" in client ? client.note : undefined;
+              return (
+                <article key={client.name} className="rounded-2xl border border-[#e7e4d8] bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+                  <div className="overflow-hidden rounded-xl border border-[#ece8db] bg-[#fcfcfa]">
+                    <Image
+                      src={client.logo}
+                      alt={`${client.name} logo`}
+                      width={520}
+                      height={220}
+                      className="h-24 w-full object-contain p-2"
+                    />
+                  </div>
+                  <p className="mt-3 text-sm font-semibold text-[#1b3459]">{client.name}</p>
+                  {typeof note === "string" ? <p className="mt-1 text-xs text-[#6a707b]">{note}</p> : null}
+                </article>
+              );
+            })}
           </div>
         </section>
 
